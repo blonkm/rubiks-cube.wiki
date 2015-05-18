@@ -1,5 +1,3 @@
-# Road map
-
 ## V0.1
 - cube looks good
 - control buttons are working (R,L,etc)
