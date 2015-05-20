@@ -1,2 +1,1 @@
-[[home|home]]
-[[documentation|documentation]] [[road map|road map]]
+[[home|home]] | [[documentation|documentation]] | [[road map|road map]]
