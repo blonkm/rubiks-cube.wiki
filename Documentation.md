@@ -1,0 +1,67 @@
+## What is GLube?
+GLube is an animated WebGL Rubik's cube
+
+## Why was it created?
+GLube was made to replace java applets, because modern browsers are phasing out java.
+
+## Who made it?
+My name is Michiel van der Blonk. I have used an initial 3D demo by Tiffany Wang and have made it into an embeddable, configurable object.
+
+## Is it free?
+Absolutely. Free as in speech and in beer.
+
+## How do I use it?
+First, download a copy of the latest version. Unzip to a local server, a directory or upload it to your favorite hosting provider. You can use PHP support (index.php), or use the plain HTML versions (example.html).
+
+There are three parameters
+
+### alg
+An algorithm to perform before the cube is shown. 
+Possible moves are R,L,B,F,U,D,M,E,S
+Inverse moves are done using either ' or -, e.g. R', D-
+Double moves are done using 2, e.g. R2, M2
+
+### type
+Either solver or generator. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer
+
+### stickers
+An exact configuration of 54 stickers, or a shortcut code for a typical configuration, like PLL or F2L.
+
+The default order of RubikPlayer faces is F, R, D, B, L, U
+The cube is always shown with yellow on top
+The standard scheme used is: rrrrrrrrrgggggggggwwwwwwwwwooooooooobbbbbbbbbyyyyyyyyy
+
+You can use 8 color codes on the cube:
+- r: red
+- o: orange
+- b: blue
+- g: green
+- y: yellow
+- w: white
+- b: black
+- x: grey
+The grey looks better than the black, IMHO.
+
+## Configuration
+There are 2 ways to configure the cube:
+
+### 1. Using url (PHP)
+Example: index.php?stickers=F2L&alg=R'&type=solver would show a cube with only the first two layers in color, and the last layer in grey.
+
+### 2. Using HTML
+In an html page you can use data attributes.
+
+```html
+E.g. <canvas id="glcanvas" data-stickers="F2L" data-alg="R">
+```
+
+Only one cube per page is possible. I am working on this.
+Please note the canvas *needs* an id="glcanvas".
+
+## Special Thanks
+I would like to give hommage to the following persons, on whose shoulders I stand, for their great work:
+- Werner Randelshofer, creator of RubikPlayer and CubeTwister. 
+- Josef Jelinek, creator of Animcube, the applet with more options than you can count
+- Lars Petrus, creator of RoofPig, a WebGL player with many options (and of course, the Petrus method)
+- Lucas Garron, creator of Twisty.js, alg.js and alg.garron.js
+- BCube - for being a hard working beta tester
