@@ -63,5 +63,5 @@ I would like to give hommage to the following persons, on whose shoulders I stan
 - Werner Randelshofer, creator of RubikPlayer and CubeTwister. 
 - Josef Jelinek, creator of Animcube, the applet with more options than you can count
 - Lars Petrus, creator of RoofPig, a WebGL player with many options (and of course, the Petrus method)
-- Lucas Garron, creator of Twisty.js, alg.js and alg.garron.js
-- BCube - for being a hard working beta tester
+- Lucas Garron (@lgarron), creator of Twisty.js, alg.js and alg.garron.js
+- @BCube2 - for being a hard working beta tester
