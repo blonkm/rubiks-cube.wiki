@@ -1,5 +1,6 @@
 ## What is GLube?
 GLube is an animated WebGL Rubik's cube
+![GLube](https://cloud.githubusercontent.com/assets/9397116/7780132/38388128-00a9-11e5-92d8-16092250905f.PNG)
 
 ## Why was it created?
 GLube was made to replace java applets, because modern browsers are phasing out java.
