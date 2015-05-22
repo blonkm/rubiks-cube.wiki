@@ -25,7 +25,7 @@ Double moves are done using 2, e.g. R2, M2
 Either solver or generator. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer
 
 ### stickers
-An exact configuration of 54 stickers, or a shortcut code for a typical configuration, like PLL or F2L.
+An configuration of 54 stickers or less, or a shortcut code for a typical configuration, like PLL or F2L.
 
 The default order of RubikPlayer faces is F, R, D, B, L, U
 The cube is always shown with yellow on top
@@ -38,9 +38,11 @@ You can use 8 color codes on the cube:
 - g: green
 - y: yellow
 - w: white
-- b: black
+- k: black
 - x: grey
 The grey looks better than the black, IMHO.
+
+If you use any other character, it defaults to grey. If you use less than 54 characters, the ones remaining default to grey.
 
 ## Configuration
 There are 2 ways to configure the cube:
