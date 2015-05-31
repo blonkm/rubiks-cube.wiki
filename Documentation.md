@@ -23,7 +23,7 @@ Inverse moves are done using either ' or -, e.g. R', D-
 Double moves are done using 2, e.g. R2, M2
 
 ### type
-Either solver or generator. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer
+Either *solver* or *generator*. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer
 
 ### stickers
 An configuration of 54 stickers or less, or a shortcut code for a typical configuration, like PLL or F2L.
@@ -50,6 +50,8 @@ There are 2 ways to configure the cube:
 
 ### 1. Using url (PHP)
 Example: index.php?stickers=F2L&alg=R'&type=solver would show a cube with only the first two layers in color, and the last layer in grey.
+Note that these parameters are defaults. If you have more than one cube on the page, you can override the defaults by using e.g. alg1=...&stickers1=...&alg2=...&stickers2=...
+The numbers are given in the order of the cubes in html.
 
 ### 2. Using HTML
 In an html page you can use data attributes.
@@ -57,9 +59,7 @@ In an html page you can use data attributes.
 ```html
 E.g. <canvas id="glcanvas" data-stickers="F2L" data-alg="R">
 ```
-
-Only one cube per page is possible. I am working on this.
-Please note the canvas *needs* an id="glcanvas".
+Please note the canvas *needs* to be embedded in an element with class="glube".
 
 ## Special Thanks
 I would like to give hommage to the following persons, on whose shoulders I stand, for their great work:
