@@ -2,4 +2,4 @@ Currently there is only one site with GLube demonstrated "in the wild": my own w
 
 http://www.vanderblonk.com/
 
-If you know of any other websites that use GLube, let me know at blonkm@gmail.com!
+If you know of any other websites that use GLube, let me know at blonkm@gmail.com.
