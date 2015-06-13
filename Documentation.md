@@ -22,6 +22,9 @@ Possible moves are R,L,B,F,U,D,M,E,S,r,l,b,f,u,d,x,y,z
 Inverse moves are done using either ' or -, e.g. R', D-
 Double moves are done using 2, e.g. R2, M2
 
+### initscript
+An algorithm to be performed before showing the cube. Note that it is performed after the initial alg parameter. This way you can use it e.g. to rotate the cube using z2 without having to show it in the algorithm on screen.
+
 ### type
 Either *solver* or *generator*. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer
 
@@ -66,6 +69,6 @@ I would like to give hommage to the following persons, on whose shoulders I stan
 - Tiffany Wang <https://github.com/tinnywang>, creator of the original software GLube was forked off.
 - Werner Randelshofer, creator of [RubikPlayer](http://www.randelshofer.ch/cubetwister/doc/guide/cubeplayer/cubeplayer_applettag.html) and [CubeTwister](http://www.randelshofer.ch/cubetwister/). 
 - Josef Jelinek, creator of [Animcube](http://software.rubikscube.info/AnimCube/), the applet with more options than you can count
-- Lars Petrus <https://github.com/larspetrus>, creator of RoofPig, a WebGL player with many options (and of course, the Petrus method)
+- Lars Petrus <https://github.com/larspetrus>, creator of RoofPig, a WebGL player with many options (and of course, the [Petrus method](http://lar5.com))
 - Lucas Garron <http://github.com/lgarron>, creator of Twisty.js, alg.js and alg.garron.js
-- <http://github.com/BCube2> - for being a hard working beta tester
+- Tadeás Miler <http://github.com/BCube2> - for being a hard working beta tester. See his site at http://hlavolam.maweb.eu/
