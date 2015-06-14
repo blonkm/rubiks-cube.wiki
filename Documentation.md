@@ -48,6 +48,9 @@ The grey looks better than the black, IMHO.
 
 If you use any other character, it defaults to grey. If you use less than 54 characters, the ones remaining default to grey.
 
+### scramble-length
+The scramble-length parameter defines the default number of moves to be performed on clicking the scramble button. The html contains an input field that can also be set, but which is hidden by CSS styling. 
+
 ## Configuration
 There are 2 ways to configure the cube:
 
@@ -62,10 +65,10 @@ In an html page you can use data attributes.
 ```html
 E.g. <div class="glube"><canvas data-stickers="F2L" data-alg="R">...</div>
 ```
-Please note the canvas *needs* to be embedded in an element with class="glube".
+Please note the canvas *needs* to be embedded in an element with class="glube". Also note scramble-length is not a data attribute. Instead it is set in the input field named scramble-length.
 
 ## Special Thanks
-I would like to give hommage to the following persons, on whose shoulders I stand, for their great work:
+I would like to give homage to the following persons, on whose shoulders I stand, for their great work:
 - Tiffany Wang <https://github.com/tinnywang>, creator of the original software GLube was forked off
 - Werner Randelshofer, creator of [RubikPlayer](http://www.randelshofer.ch/cubetwister/doc/guide/cubeplayer/cubeplayer_applettag.html) and [CubeTwister](http://www.randelshofer.ch/cubetwister/) 
 - Josef Jelinek, creator of [Animcube](http://software.rubikscube.info/AnimCube/), the applet with more options than you can count
