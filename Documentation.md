@@ -18,7 +18,7 @@ There are several parameters, namely:
 
 ### alg
 An algorithm to perform after the cube is shown. 
-Possible moves are R,L,B,F,U,D,M,E,S,r,l,b,f,u,d,x,y,z
+Possible moves are R,L,B,F,U,D,M,E,S,r,l,b,f,u,d,x,y,z. 
 Inverse moves are done using either ' or -, e.g. R', D-. 
 Double moves are done using 2, e.g. R2, M2.
 
