@@ -1,5 +1,5 @@
 ## What is GLube?
-GLube is an animated WebGL Rubik's cube
+GLube is an animated WebGL Rubik's cube.
 ![GLube](https://cloud.githubusercontent.com/assets/9397116/7780132/38388128-00a9-11e5-92d8-16092250905f.PNG)
 
 ## Why was it created?
@@ -14,25 +14,25 @@ Absolutely. Free as in speech and in beer.
 ## How do I use it?
 First, download a copy of the latest version. Unzip to a local server, a directory or upload it to your favorite hosting provider. You can use PHP support (index.php), or use the plain HTML versions (example.html).
 
-There are three parameters
+There are several parameters, namely:
 
 ### alg
-An algorithm to perform before the cube is shown. 
+An algorithm to perform after the cube is shown. 
 Possible moves are R,L,B,F,U,D,M,E,S,r,l,b,f,u,d,x,y,z
-Inverse moves are done using either ' or -, e.g. R', D-
-Double moves are done using 2, e.g. R2, M2
+Inverse moves are done using either ' or -, e.g. R', D-. 
+Double moves are done using 2, e.g. R2, M2.
 
 ### initscript
-An algorithm to be performed before showing the cube. Note that it is performed after the initial alg parameter. This way you can use it e.g. to rotate the cube using z2 without having to show it in the algorithm on screen.
+An algorithm to be performed before showing the cube. Note that it is performed before the initial alg parameter. This way you can use it e.g. to rotate the cube using z2 without having to show it in the algorithm on screen.
 
 ### type
-Either *solver* or *generator*. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer
+Either *solver* or *generator*. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer.
 
 ### stickers
 An configuration of 54 stickers or less, or a shortcut code for a typical configuration, like PLL or F2L.
 
-The default order of RubikPlayer faces is F, R, D, B, L, U
-The cube is always shown with yellow on top
+The default order of RubikPlayer faces is F, R, D, B, L, U.
+The cube is always shown with yellow on top.
 The standard scheme used is: rrrrrrrrrgggggggggwwwwwwwwwooooooooobbbbbbbbbyyyyyyyyy
 
 You can use 8 color codes on the cube:
@@ -71,4 +71,4 @@ I would like to give hommage to the following persons, on whose shoulders I stan
 - Josef Jelinek, creator of [Animcube](http://software.rubikscube.info/AnimCube/), the applet with more options than you can count
 - Lars Petrus <https://github.com/larspetrus>, creator of RoofPig, a WebGL player with many options (and of course, the [Petrus method](http://lar5.com))
 - Lucas Garron <http://github.com/lgarron>, creator of Twisty.js, alg.js and alg.garron.js
-- Tadeás Miler <http://github.com/BCube2> - for being a hard working beta tester. See his site at http://hlavolam.maweb.eu/
+- Tadeás Miler (this guy does not belong to this list) <http://github.com/BCube2> - for being a hard working beta tester. See his site at http://hlavolam.maweb.eu/
