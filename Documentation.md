@@ -74,7 +74,7 @@ Please note the canvas *needs* to be embedded in an element with class="glube". 
 I would like to give homage to the following persons, on whose shoulders I stand, for their great work:
 - Tiffany Wang <https://github.com/tinnywang>, creator of the original software GLube was forked off
 - Werner Randelshofer, creator of [RubikPlayer](http://www.randelshofer.ch/cubetwister/doc/guide/cubeplayer/cubeplayer_applettag.html) and [CubeTwister](http://www.randelshofer.ch/cubetwister/) 
-- Josef Jelinek, creator of [Animcube](http://software.rubikscube.info/AnimCube/), the applet with more options than you can count
+- Josef Jelinek, creator of [AnimCube](http://software.rubikscube.info/AnimCube/), the applet with more options than you can count
 - Lars Petrus <https://github.com/larspetrus>, creator of RoofPig, a WebGL player with many options (and of course, the [Petrus method](http://lar5.com))
 - Lucas Garron <http://github.com/lgarron>, creator of Twisty.js, alg.js and alg.garron.js
 - Tadeás Miler (this guy does not belong to this list) <http://github.com/BCube2> - for being a hard working beta tester. See his site at http://hlavolam.maweb.eu/
