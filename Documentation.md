@@ -51,6 +51,9 @@ If you use any other character, it defaults to grey. If you use less than 54 cha
 ### scramble-length
 The scramble-length parameter defines the default number of moves to be performed on clicking the scramble button. The html contains an input field that can also be set, but which is hidden by CSS styling. 
 
+### playable
+The playable parameter is a boolean (true or false) value that, when set to false, disables the layer rotations by the website visitor. The visitor can still drag the whole cube around to look at it. Note that the algorithm input and play button are still visible, and should be hidden from view if you wish to disable playing altogether.
+ 
 ## Configuration
 There are 2 ways to configure the cube:
 
