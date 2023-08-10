@@ -25,11 +25,12 @@ Double moves are done using 2, e.g. R2, M2.
 ### initscript
 An algorithm to be performed before showing the cube. Note that it is performed before the initial alg parameter. This way you can use it e.g. to rotate the cube using z2 without having to show it in the algorithm on screen.
 
-### type
+### type 
 Either *solver* or *generator*. Solver shows the cube before the algorithm if performed and ends in a solved cube. Generator shows a solved cube and puts the algorithm in the input box, so it can be performed. Please note that 'solver' is unable to actually solve a scrambled cube. The naming convention is taken from RubikPlayer.
+Note: for Wordpress plugin: scripttype, since Type is used for the type of applet
 
 ### stickers
-An configuration of 54 stickers or less, or a shortcut code for a typical configuration, like PLL or F2L.
+An configuration of 54 stickers or less, or a shortcut code for a typical configuration, like OLL, PLL or F2L.
 
 The default order of RubikPlayer faces is F, R, D, B, L, U.
 The cube is always shown with yellow on top.
